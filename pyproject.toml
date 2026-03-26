@@ -1,0 +1,28 @@
+[project]
+name = "diff-rendering"
+version = "0.1.0"
+description = "Local runnable setup for hackathon_activation_optimization notebook (diffvg + OpenCLIP)."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "anywidget>=0.9.21",
+  "cssutils>=2.11.1",
+  "ipykernel>=6.29.0",
+  "jupyterlab>=4.2.0",
+  "matplotlib>=3.8.0",
+  "numpy>=1.26.0",
+  "open-clip-torch>=2.24.0",
+  "pillow>=10.3.0",
+  "plotly>=5.22.0",
+  "scikit-image>=0.23.0",
+  "svgpathtools>=1.7.2",
+  "torch>=2.3.0",
+  "torchvision>=0.18.0",
+  "tqdm>=4.66.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+  "ruff>=0.6.0",
+]
+

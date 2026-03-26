@@ -1,0 +1,4 @@
+modules/
+results/
+.venv/
+.ipynb_checkpoints/

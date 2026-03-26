@@ -2,6 +2,10 @@
 
 This repository contains an educational notebook, `hackathon_activation_optimization.ipynb`, for experimenting with differentiable rendering using `diffvg` (`pydiffvg`) and CLIP-based objectives.
 
+## Open in Google Colab
+
+Run the notebook on Colab (no local setup): `https://colab.research.google.com/drive/113MqrpFdbuqwWE79iZAx-Y5eFuV9JMkH?usp=sharing`
+
 The goal is to let people play with vector graphics optimization by changing:
 - the **generator** (how images are parameterized),
 - the **critic** (how images are scored),
@@ -9,13 +13,31 @@ The goal is to let people play with vector graphics optimization by changing:
 
 ## Example output
 
-An example optimization video is included at `images/trit-logo.mp4`.
+The notebook writes outputs to `results/<run_name>/` (iteration frames, `final.png`, and `out.mp4`).
+This repo also includes a small `result/` folder with example frames/video for easy README embedding.
 
-<video src="images/trit-logo.mp4" controls muted loop playsinline width="720">
+Example key frames (side-by-side): `iter_0`, `iter_100`, `iter_495`
+
+<table>
+  <tr>
+    <td align="center"><code>iter_0.png</code></td>
+    <td align="center"><code>iter_100.png</code></td>
+    <td align="center"><code>iter_495.png</code></td>
+  </tr>
+  <tr>
+    <td><img src="result/iter_0.png" width="240" /></td>
+    <td><img src="result/iter_100.png" width="240" /></td>
+    <td><img src="result/iter_495.png" width="240" /></td>
+  </tr>
+</table>
+
+Video: `result/trit-logo.mp4`
+
+<video src="result/trit-logo.mp4" controls muted loop playsinline width="720">
 
 </video>
 
-[Open video directly](images/trit-logo.mp4)
+[Open video directly](result/trit-logo.mp4)
 
 ## What the notebook teaches
 

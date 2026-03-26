@@ -1,4 +1,8 @@
 modules/
+
+# Ignore all results by default, but keep a small committed example for the README.
 results/
+
+
 .venv/
 .ipynb_checkpoints/
